@@ -1,0 +1,14 @@
+.picture-wrapper {
+  width: 100%;
+  background-color: lightgrey;
+}
+
+.selected {
+  border-radius: 20px;
+}
+
+.background {
+  background-color: white;
+  overflow: hidden;
+}
+

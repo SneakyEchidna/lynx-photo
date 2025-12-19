@@ -1,0 +1,18 @@
+.menu {
+  background-color: black;
+  border-radius: 10px;
+  border: 1px solid white;
+  padding: 10px;
+  position: absolute;
+  right: 35px;
+  z-index: 5;
+  transition:
+    transform 200ms ease-in-out,
+    opacity 300ms;
+}
+
+.text {
+  color: white;
+  font-size: 18px;
+  padding: 5px 0;
+}

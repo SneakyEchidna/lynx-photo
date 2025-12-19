@@ -1,0 +1,27 @@
+.image-list-header {
+  background-color: black;
+  padding: 10px 10px;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.image-list-title {
+  color: white;
+  font-size: 20px;
+  overflow: hidden;
+  align-self: flex-start;
+}
+
+.image-list-menu {
+  color: white;
+  font-size: 20px;
+  flex-shrink: 1;
+  align-self: flex-end;
+  transition: height 2s;
+}
+
+.text {
+  color: white;
+  font-size: 20px;
+}
